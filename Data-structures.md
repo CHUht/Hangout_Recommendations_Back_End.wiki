@@ -1,0 +1,1 @@
+### structure of data sent from backend to frontend
